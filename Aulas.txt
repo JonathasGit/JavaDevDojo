@@ -1,0 +1,83 @@
+Tentei começar o curso 10/12/2025 - Não deu certo. 
+22/1/26 - Voltei a ver as aulas 
+30/08/2026 - Atualizei o projeto e vou voltar a ver as aulas. 
+
+
+Aulas do cursos: 
+
+Aula 00  (18/2/2026) = 00 - Maratona Java Virado No Jiraya - Bem-vindo
+
+Falando sobre o que tem no curso.
+
+--------------------------------------------------------------------
+
+Aula 01 (19/2/2026) - O que esperar do curso 
+Fala das aulas e o que faz no curso. 
+
+--------------------------------------------------------------------
+
+Aula 02 - Como Java Funciona (20/02/2026)
+Mostra sobre JVM. 
+
+--------------------------------------------------------------------
+
+Aula 03 - Fazendo o download da JDK 15 (20 e 21/02/2026)
+
+
+Mostrou a historia da versão do Java. 
+
+
+--------------------------------------------------------------------
+
+Aula 04 - COnfigurando variaveis de Ambiente 
+
+JAva Home - configurar esse valor nas variaveis de Ambiente. 
+
+
+--------------------------------------------------------------------
+
+Aula 05 - Executando compilação manualmente 
+Aula finalizada dia 11/03/2026  
+
+
+--------------------------------------------------------------------
+
+Aula 06 - Download da IDE IntelliJ Community
+Aula finalizada em 07/04/2026
+
+Somente download da ide IntelliJ
+
+--------------------------------------------------------------------
+
+
+Aula 07 - Conhecendo a IDE IntelliJ Community
+
+Somente mostrando como executar a ide. 
+
+--------------------------------------------------------------------
+
+
+Aula 08 - Organizando o código em pacotes
+
+Configurando a ide
+Aula finalizada em 08/04/2026
+
+---------------------------------------------------------------------
+
+Aula 09 - Comentários
+
+//comentário em linha. 
+Aula finalizada em 09/04/2026
+
+---------------------------------------------------------------------
+
+
+Aula 10 - Tipos primitivos pt 01 - convenções de variáveis
+
+
+
+
+
+
+
+

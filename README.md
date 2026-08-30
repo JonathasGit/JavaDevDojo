@@ -8,6 +8,8 @@ Curso do Youtube Maratona Java Virado No Jiraya
  
  <hr>
  <p align="center">👉   284 Aulas </p>
+ <p align="center">👉 1/200 30/08/2026 </p>
+ 
  <hr>
  <br>
  ✅ Introdução ao desenvolvimento de páginas; <br>
